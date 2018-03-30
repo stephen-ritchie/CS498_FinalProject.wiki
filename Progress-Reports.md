@@ -1,6 +1,6 @@
 Date: 3/30/17
 
-Meeting: 
+Meeting minutes: 
 Discussed possible implementations for future iterations and progress made so far
 Looked at possible plugins on GitHub that have implementation similar to ours
 We'll need a create simple Java test file in order to run tests for error percentage and code coverage
