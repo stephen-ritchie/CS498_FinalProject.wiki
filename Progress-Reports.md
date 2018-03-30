@@ -1,3 +1,17 @@
+Date: 3/30/17
+
+Meeting: 
+Discussed possible implementations for future iterations and progress made so far
+Looked at possible plugins on GitHub that have implementation similar to ours
+We'll need a create simple Java test file in order to run tests for error percentage and code coverage
+
+Attributions:
+Stephen investigated the existing mailer wiki and figured out how to manipulate the front-end to create new mailing options and new fields. We still need to figure out how the front end ties in to the back end.
+Stephen suggested we could use gcov and shell commands in the terminal to make an IO file from which to capture the code coverage of the code
+
+Discussion:
+There's currently a plugin that tells you the percentage of errors within the code. We can combine facets of that with the mailer plugin to implement some of the ideas we had for the previous iteration
+
 Date: 3/9/17
 
 Meeting minutes:
