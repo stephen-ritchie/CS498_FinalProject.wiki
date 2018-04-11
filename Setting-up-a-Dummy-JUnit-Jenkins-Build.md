@@ -1,3 +1,7 @@
+# Introduction
+This guide is designed to help you set up a very simple Jenkins build that uses JUnit tests.  Since our plugin is designed mostly off of the results of test cases, the content of the program is not important.  If you look into ```TestProject`` you'll see it's just a HelloWorld program with 10 JUnit tests that can be hard-coded to pass or fail.  
+
+# Steps
 ## Download the TestProject folder onto your Jenkins machine
 To make a long story short, Jenkins is very particular about the directories that it can and cannot operate within.  There's a lot of weird permission issues that will conflict with Maven if you have this project sitting in the wrong place.  
 
