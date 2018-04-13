@@ -42,4 +42,5 @@ We'll start by creating user stories for more ideas for our plugin so we have a 
 ### Attributions:
 * Stephen created a 'dummy' Java project with 10 hard-coded JUnit tests.  This project has support for Maven, and can be used within a Jenkins build to test our email logic.
 * Stephen created a [Wiki Page](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Setting-up-the-Dummy-JUnit-Jenkins-Build) to help team members configure their instance of Jenkins correctly, and to setup the dummy Java project as a build.
+* Stephen created a [Wiki Page](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Packaging-up-a-plugin) tutorial on how to use Maven to package Jenkins plugin source code into an .hpi file, which is the file format required to upload a plugin into Jenkins.
 ### Discussion:
