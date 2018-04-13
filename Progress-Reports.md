@@ -38,6 +38,8 @@ We'll start by creating user stories for more ideas for our plugin so we have a 
 
 ## Date: 4/13/18
 ### Meeting minutes:
-Worked on Iteration 3 requirements
+* Worked on Iteration 3 requirements
 ### Attributions:
+* Stephen created a 'dummy' Java project with 10 hard-coded JUnit tests.  This project has support for Maven, and can be used within a Jenkins build to test our email logic.
+* Stephen created a [Wiki Page](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Setting-up-the-Dummy-JUnit-Jenkins-Build) to help team members configure their instance of Jenkins correctly, and to setup the dummy Java project as a build.
 ### Discussion:
