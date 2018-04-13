@@ -47,3 +47,4 @@ We'll start by creating user stories for more ideas for our plugin so we have a 
 ### Discussion:
 * **Problem:** Github integration with Jenkins appears to not work, but hasn't been formally confirmed.  This may be due to the fact that the repo is private.  We believe there is an authentication configuration within Jenkins that needs to be setup to allow it access to the repo
 * **Improvement:** It may be worth it to set up a shared Jenkins instance on a VM.  Jenkins is a pain in the butt when it does not work, and this has slowed down progress significantly.
+* **Requirement:** Eventually our plugin will need to be able to tell Jenkins the dependency plugins that are required.  This may be done through pom.xml?
