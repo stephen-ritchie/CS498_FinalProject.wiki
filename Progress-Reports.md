@@ -44,3 +44,5 @@ We'll start by creating user stories for more ideas for our plugin so we have a 
 * Stephen created a [Wiki Page](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Setting-up-the-Dummy-JUnit-Jenkins-Build) to help team members configure their instance of Jenkins correctly, and to setup the dummy Java project as a build.
 * Stephen created a [Wiki Page](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Packaging-up-a-plugin) tutorial on how to use Maven to package Jenkins plugin source code into an .hpi file, which is the file format required to upload a plugin into Jenkins.
 ### Discussion:
+* Problem: Github integration with Jenkins appears to not work, but hasn't been formally confirmed.  This may be due to the fact that the repo is private.  We believe there is an authentication configuration within Jenkins that needs to be setup to allow it access to the repo
+* Improvement: It may be worth it to set up a shared Jenkins instance on a VM.  Jenkins is a pain in the butt when it does not work, and this has slowed down progress significantly.
