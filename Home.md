@@ -2,3 +2,7 @@
 - Required Documents
   *  [Progress Reports](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Progress-Reports)
   *  [User Stories](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/User-Stories)
+- Tutorials and Other Help
+  *  [Packaging up a Plugin](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Packaging-up-a-plugin)
+- Useful Information
+  *  [Existing Jenkins Plugin Summaries](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Existing-Jenkins-Plugin-Summaries)
