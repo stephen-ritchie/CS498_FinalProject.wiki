@@ -1,6 +1,3 @@
-author: Stephen Ritchie
-
-
 ## [Mailer Plugin](https://wiki.jenkins.io/display/JENKINS/Mailer)
 This is a fairly simple mailer plugin for Jenkins based on the core email functionality.  After looking through this and Email-Ext Plugin, this one seems easier to understand.  The "gui" it creates shows up under the Configuration panel for each item being run.  Theoretically, we should be able to add checkboxes to this gui for each option a customer does/doesn't want, and then implement those options in java.
 
