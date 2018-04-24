@@ -1,3 +1,5 @@
+This is the official wiki page for our Jenkins email plugin!  This plugin was a group project assigned as a part of CS498 at the University of Kentucky.  Below is a table of contents outlining the documents contained within this wiki.
+
 ## Table of Contents
 - Required Documents
   *  [Progress Reports](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Progress-Reports)
