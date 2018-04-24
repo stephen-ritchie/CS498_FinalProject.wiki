@@ -1,3 +1,4 @@
+###### Written by Stephen Ritchie
 # Introduction
 This page describes how to install a plugin from an .hpi file.  It is a fairly straightforward process, but has been documented for completeness.
 # Steps
