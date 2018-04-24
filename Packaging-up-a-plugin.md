@@ -1,4 +1,3 @@
-###### Written by Stephen Ritchie
 # Introduction
 To prepare a plugin for Jenkins it must be packaged into an .hpi file.  Maven is used to package up your source code into this form, and the steps are outlined below.
 # Steps
