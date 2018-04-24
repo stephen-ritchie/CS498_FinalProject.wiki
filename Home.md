@@ -7,4 +7,5 @@
   *  [Installing a Plugin](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Installing-a-Plugin)
 - Useful Information
    *  [Setting up this plugin](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Setting-up-this-plugin)
-  *  [Existing Jenkins Plugin Summaries](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Existing-Jenkins-Plugin-Summaries)
+   *  [Existing Jenkins Plugin Summaries](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Existing-Jenkins-Plugin-Summaries)
+   *  [Known Bugs](https://github.com/stephen-ritchie/CS498_FinalProject/wiki/Known-Bugs)
